@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Tutti Ad API](#tutti-ad-api) | `/v2/tutti/ad` | 2 | Read one Tutti ad, including price, location, and the published timestamp. |
-| [Tutti Search API](#tutti-search-api) | `/v2/tutti/search` | 2 | List Tutti classifieds from a search URL, with price, location, and the published timestamp. |
+| [Tutti Ad API](#tutti-ad-api) | `/v2/tutti/ad` | 200 | Read one Tutti ad, including price, location, and the published timestamp. |
+| [Tutti Search API](#tutti-search-api) | `/v2/tutti/search` | 200 | List Tutti classifieds from a search URL, with price, location, and the published timestamp. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Tutti ad, including price, location, and the published timestamp.
 
-`GET | POST https://api.piloterr.com/v2/tutti/ad` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/tutti/ad` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -164,7 +164,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List Tutti classifieds from a search URL, with price, location, and the published timestamp.
 
-`GET | POST https://api.piloterr.com/v2/tutti/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/tutti/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -341,7 +341,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/tutti/ad` **2**, `/v2/tutti/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/tutti/ad` **200**, `/v2/tutti/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Tutti API return?
 
